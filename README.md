@@ -186,6 +186,6 @@ Pedido invalido. Digite opcoes. para ver os valores aceitos (N deve ser inteiro 
 
 ## 7. Limitações
 
-- Ausência de mais níveis no algoritmo.
-- Os atributos de energia, ritmo e clima de cada música são classificações subjetivas.
+- Humor, atividade e horário exigem a mesma energia, então alguns pedidos voltam menores;
+- Os atributos de energia, ritmo e clima de cada música são classificações subjetivas;
 - A base tem 100 músicas, e alguns gêneros têm poucas.
