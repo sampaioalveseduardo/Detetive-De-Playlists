@@ -1,8 +1,10 @@
 # Detetive De Playlists
 
 Projeto Avaliativo de **Lógica para Ciências da Computação** em Prolog.
-Orientador: Allanyo Antônio Silva Santos
-**Autores:** Eduardo Sampaio e Luiz Henrique
+
+**Orientador:** Allanyo Antônio Silva Santos.
+
+**Autores:** Eduardo Sampaio e Luiz Henrique.
 
 ---
 
